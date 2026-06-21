@@ -1,0 +1,29 @@
+
+===========================================
+2026-06-18T12:05:56.094279100 - Inicio de prueba: Validación de menú principal
+2026-06-18T12:05:59.856820700 - Página inicial cargada con éxito
+2026-06-18T12:06:04.258333500 - Clic realizado en opción del menú: Home
+2026-06-18T12:06:06.310350800 - Clic realizado en opción del menú: Contact
+2026-06-18T12:06:09.504379700 - Clic realizado en opción del menú: About us
+2026-06-18T12:06:11.064901200 - Error en la navegación del menú: element not interactable
+  (Session info: chrome=149.0.7827.103)
+Build info: version: '4.43.0', revision: 'dd0f534'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '24.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [989a5498b22916537cfb6230d8109b09, clickElement {id=f.F3072B5D7A36C8D72A963B30FF94D29F.d.4C03B6A52B41CCDEB4C46D75B01AA6C7.e.154}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.103, chrome: {chromedriverVersion: 149.0.7827.155 (07b52360cc1..., userDataDir: C:\Users\greyl\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56866}, goog:processID: 54992, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56866/devtoo..., se:cdpVersion: 149.0.7827.103, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (989a5498b22916537cfb6230d8109b09)] -> xpath: //div[@id='exampleModal' or @id='videoModal' or @id='logInModal']//button[@class='close' or contains(text(),'Close')]]
+Session ID: 989a5498b22916537cfb6230d8109b09
+2026-06-18T12:06:11.092993200 - Fin de la prueba del Ejercicio 7
+===========================================
+
+===========================================
+2026-06-20T23:35:35.171863500 - Inicio de prueba: Validación de menú principal
+2026-06-20T23:35:36.739879100 - Página inicial cargada con éxito
+2026-06-20T23:35:38.754170 - Clic realizado en opción del menú: Home
+2026-06-20T23:35:41.249367200 - Clic realizado en opción del menú: Contact
+2026-06-20T23:35:44.789658100 - Clic realizado en opción del menú: About us
+2026-06-20T23:35:49.753959400 - Clic realizado en opción del menú: Cart
+2026-06-20T23:35:53.552956600 - Clic realizado en opción del menú: Log in
+2026-06-20T23:35:57.232923900 - Fin de la prueba del Ejercicio 7
+===========================================

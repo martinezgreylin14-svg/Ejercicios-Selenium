@@ -1,0 +1,9 @@
+
+===========================================
+2026-06-18T11:58:34.914755300 - Inicio de prueba: Validación de login incorrecto
+2026-06-18T11:58:43.448088300 - Página de login de OrangeHRM cargada
+2026-06-18T11:58:46.552174800 - Ingreso de credenciales inválidas realizado
+2026-06-18T11:58:49.504468800 - Intento de inicio de sesión enviado
+2026-06-18T11:58:50.867522 - Error de autenticación detectado en pantalla: Invalid credentials
+2026-06-18T11:58:51.374421500 - Fin de la prueba del Ejercicio 3
+===========================================

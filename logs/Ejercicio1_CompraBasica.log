@@ -1,0 +1,12 @@
+
+===========================================
+2026-06-18T11:28:12.544335 - [EVENTO 1] Inicio de prueba de Compra Básica
+2026-06-18T11:28:15.225191500 - [EVENTO 2] Navegación exitosa a Demoblaze
+2026-06-18T11:28:18.829344600 - [EVENTO 3] Clic en el producto 'Samsung galaxy s6'
+2026-06-18T11:28:20.249225400 - [EVENTO 4] Botón 'Add to cart' presionado
+2026-06-18T11:28:20.811304200 - [EVENTO 5] Alerta de confirmación aceptada en el navegador
+2026-06-18T11:28:21.647278600 - [EVENTO 6] Navegación al Carrito solicitada
+2026-06-18T11:28:23.533075800 - [EVENTO 7] Modal 'Place Order' abierto
+2026-06-18T11:28:24.788032700 - [EVENTO 8] Formulario enviado y compra finalizada exitosamente
+2026-06-18T11:28:25.220961100 - Fin de la prueba del Ejercicio 1
+===========================================
